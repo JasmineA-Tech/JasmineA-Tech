@@ -1,7 +1,5 @@
 <!-- JasmineA-Tech Profile README -->
 
-![Cozy VT Workspace at Sunset](./assets/cozy-vt-workspace-banner.png)
-
 # Hi, I'm Jasmine Alabi 👋
 
 [![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://mlh.io/events)
