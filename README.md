@@ -1,6 +1,6 @@
 <!-- JasmineA-Tech Profile README -->
 
-![Cozy VT Workspace at Sunset](https://github.com/user-attachments/assets/8faac71a-f2b1-4c1f-81b2-9ef7b8ca5d4a)
+![Cozy VT Workspace at Sunset](./assets/cozy-vt-workspace-banner.png)
 
 # Hi, I'm Jasmine Alabi 👋
 
