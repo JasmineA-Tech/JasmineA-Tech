@@ -1,21 +1,30 @@
 <!-- JasmineA-Tech Profile README -->
 
-# Hello, My name is Jasmine Alabi and I'm an aspiring Software Engineer👋
+# Hello, My name is Jasmine Alabi👋
+
+Computer Science Senior @ Virginia Tech | Software & Cloud Engineering
+
+I'm a Computer Science student at Virginia Tech with a passion for software engineering, cloud computing, and building applications that solve real-world problems. I enjoy exploring new technologies, designing user-friendly applications, and continuously developing my technical skills. 
 
 [![Github](https://skillicons.dev/icons?i=github)](https://github.com/JasmineA-Tech)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:alabijasmine2005@gmail.com)
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/jasmine-alabi-cs/)
 
-Student developer building web services, demos, and hackathon projects.
+I'm an aspiring Software Engineer who is interested in building projects that deals with programming languages, design, and Logic. 
 
 ## About Me
-- 📍 Location: United States
-- 🎓 Education: Virginia Polytechnic Institute and State University
-- 📅 Hacking Since: 2024
-- 🔭 Focus: Web development and hackathons
+- 📍Based in Northern Virginia
+- 🎓B.S. in Computer Science | Virginia Tech | May 2027
+- 👩🏾‍💻 Coding Since 2022 and Girls Who Code at Virginia Tech
+- 🌱Currently expanding my knowledge of cloud computing and backend development
+- 🔭 Interest: Software Engineering, Cloud Computing, and Full-Stack Development
+- 🏆A. James Clark Scholar Recipient
+- 💼Seeking Full-time Software Engineering opportunities after May 2027 graduation
 
 ## Tech Stack
-- 🧰 Languages: Python, JavaScript, TypeScript
+Programming Languages 
+[![Python](https://skillicons.dev/icons?i=Python)]
+JavaScript, TypeScript, C, JavaScript, SQL
 - 🌐 Web: HTML, CSS, lightweight web apps
 - ❤️ Interests: Coding, learning, and community
 
