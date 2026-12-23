@@ -22,8 +22,18 @@ I'm an aspiring Software Engineer who is interested in building projects that de
 - 💼Seeking Full-time Software Engineering opportunities after May 2027 graduation
 
 ## Tech Stack
+
+### Programming Languages
 [![Languages](https://skillicons.dev/icons?i=python,java,c,js,ts)](https://skillicons.dev)
-- 🌐 Web: HTML, CSS, lightweight web apps
+
+### Frameworks & Web Development 
+[![Frameworks](https://skillicons.dev/icons?i=react,nodejs,express,flask,spring,html,css)](https://skillicons.dev)
+
+### Cloud & Database
+[![Cloud](https://skillicons.dev/icons?i=aws,cloudflare,mysql,sqlite,dynamodb)](https://skillicons.dev)
+
+### Developer Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman)](https://skillicons.dev)
 - ❤️ Interests: Coding, learning, and community
 
 ## Featured Projects
