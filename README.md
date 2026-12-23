@@ -1,6 +1,6 @@
 <!-- JasmineA-Tech Profile README -->
 
-# Hi, I'm Jasmine Alabi 👋
+# Hello, My name is Jasmine Alabi and I'm an aspiring Software Engineer👋
 
 [![Github](https://skillicons.dev/icons?i=github)](https://github.com/JasmineA-Tech)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:alabijasmine2005@gmail.com)
