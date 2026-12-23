@@ -2,7 +2,7 @@
 
 # Hi, I'm Jasmine Alabi 👋
 
-[![Github](https://skillicons.dev/icons?i=github)]([https://www.linkedin.com/in/jasmine-alabi-cs/](https://github.com/JasmineA-Tech))
+[![Github](https://skillicons.dev/icons?i=github)](https://github.com/JasmineA-Tech)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](alabijasmine2005@gmail.com)
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/jasmine-alabi-cs/)
 
