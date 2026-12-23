@@ -39,6 +39,7 @@ I'm an aspiring Software Engineer who is interested in building projects that de
 ## Featured Projects
 - 🎲 [JasmineA-Tech](https://github.com/JasmineA-Tech/JasmineA-Tech) — Personal and hackathon projects (Python, JavaScript)
 - 💼 [Jasmine Portfolio](https://github.com/JasmineA-Tech/JasmineA-Tech/tree/main/Jasmine_Portfolio/Jasmine-Portfolios) — Portfolio website and versions
+- - 🎉 [Rejoice Signature Rentals](https://rejoicesignaturerentals.com/) — Designed, developed, and deployed an event rental website using React, TypeScript, Booqable API integration, and Cloudflare.
 
 ## GitHub Statistics
 
