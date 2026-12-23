@@ -3,7 +3,7 @@
 # Hi, I'm Jasmine Alabi 👋
 
 [![Github](https://skillicons.dev/icons?i=github)](https://github.com/JasmineA-Tech)
-[![Gmail](https://skillicons.dev/icons?i=gmail)](malito:alabijasmine2005@gmail.com)
+[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:alabijasmine2005@gmail.com)
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/jasmine-alabi-cs/)
 
 Student developer building web services, demos, and hackathon projects.
