@@ -2,10 +2,8 @@
 
 # Hi, I'm Jasmine Alabi 👋
 
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://mlh.io/events)
-[![Followers](https://img.shields.io/github/followers/JasmineA-Tech?label=Followers&style=flat-square)](https://github.com/JasmineA-Tech)
-
 [![Github](https://skillicons.dev/icons?i=github)]([https://www.linkedin.com/in/jasmine-alabi-cs/](https://github.com/JasmineA-Tech))
+[![Gmail](https://skillicons.dev/icons?i=gmail)](alabijasmine2005@gmail.com))
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/jasmine-alabi-cs/)
 
 Student developer building web services, demos, and hackathon projects.
