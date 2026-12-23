@@ -23,7 +23,7 @@ I'm an aspiring Software Engineer who is interested in building projects that de
 
 ## Tech Stack
 Programming Languages 
-[![Python](https://skillicons.dev/icons?i=Python)]
+[![Languages](https://skillicons.dev/icons?i=python,java,c,js,ts)]
 JavaScript, TypeScript, C, JavaScript, SQL
 - 🌐 Web: HTML, CSS, lightweight web apps
 - ❤️ Interests: Coding, learning, and community
